@@ -1,29 +1,31 @@
 {
-  "Name": "Comprehensive methodology for sample enrichment in EEG biomarker studies for Alzheimer’s risk classification",
-  "BIDSVersion": "1.8.0",
-  "DatasetType": "raw",
-  "License": "CC0",
+  "Acknowledgements": "We thank all participants and staff involved in data collection.",
   "Authors": [
     "Verónica Henao Isaza",
     "Carlos Andrés Tobón Quintero",
     "John Fredy Ochoa Gómez"
   ],
-  "Acknowledgements": "We thank all participants and staff involved in data collection.",
-  "HowToAcknowledge": "Please cite: Henao Isaza V, et al. Comprehensive methodology for sample enrichment in EEG biomarker studies for Alzheimer’s risk classification.",
-  "Funding": [
-    "Comité para el Desarrollo de la Investigación - CODI, Universidad de Antioquia"
-  ],
-  "ReferencesAndLinks": [
-    "https://doi.org/10.1371/journal.pone.0343722"
-  ],
+  "BIDSVersion": "1.8.0",
+  "DatasetDOI": "10.82901/nemar.on007427",
+  "DatasetType": "raw",
   "EthicsApprovals": [
     "Approval by Universidad de Antioquia Ethics Committee"
   ],
-  "DatasetDOI": "10.82901/nemar.on007427",
+  "Funding": [
+    "Comité para el Desarrollo de la Investigación - CODI, Universidad de Antioquia"
+  ],
+  "HowToAcknowledge": "Please cite: Henao Isaza V, et al. Comprehensive methodology for sample enrichment in EEG biomarker studies for Alzheimer’s risk classification.",
+  "License": "CC0",
+  "Name": "Comprehensive methodology for sample enrichment in EEG biomarker studies for Alzheimer’s risk classification",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1371/journal.pone.0343722"
+  ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.18112/openneuro.ds007427.v1.0.1"
+      "DOI": "doi:10.18112/openneuro.ds007427.v1.0.2",
+      "URL": "https://openneuro.org/datasets/ds007427/versions/1.0.2",
+      "Version": "1.0.2"
     }
   ],
-  "Version": "1.0.0"
+  "Version": "2.0.0"
 }

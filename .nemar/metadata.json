@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Comprehensive methodology for sample enrichment in EEG biomarker studies for Alzheimer’s risk classification",
-  "description": "EEG dataset accompanying the PLOS ONE article 'Comprehensive methodology for sample enrichment in EEG biomarker studies for Alzheimer's risk classification' (Henao Isaza, Aguillon, Tobón Quintero, Lopera, & Ochoa Gómez, 2026). The recordings support a methodology for enriching samples in biomarker studies that classify Alzheimer's disease risk from EEG features. Data are stored in BIDS format (BrainVision .vhdr/.eeg/.vmrk files with accompanying metadata) and released under a CC0 license.",
+  "description": "This EEG dataset supports a methodology for sample enrichment in EEG biomarker studies aimed at classifying Alzheimer's risk. It includes recordings from asymptomatic carriers of the PSEN1-E280A variant (G1) and matched healthy non-carrier controls (G2). The data are intended for developing and validating EEG-based biomarkers of familial Alzheimer's disease risk.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -17,20 +17,34 @@
       "term": "EEG"
     },
     {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
       "term": "Alzheimer Disease",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D000544"
     },
     {
-      "term": "Biomarkers",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015415"
+      "term": "PSEN1-E280A"
+    },
+    {
+      "term": "biomarkers"
     },
     {
       "term": "risk classification"
     },
     {
-      "term": "sample enrichment"
+      "term": "asymptomatic carriers"
+    },
+    {
+      "term": "Presenilin-1",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D051136"
+    },
+    {
+      "term": "Familial Alzheimer's disease"
     }
   ],
   "related_identifiers": [
@@ -50,7 +64,7 @@
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "10.18112/openneuro.ds007427.v1.0.1",
+      "identifier": "10.18112/openneuro.ds007427.v1.0.2",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
     }
@@ -81,5 +95,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "d6c4c27eefefd442d18606fd4cccfea0ab2f1241e7ba1321da024bf8536badf0"
+  "source_hash": "487ebf57f95fa18e437582b609a0131732fb1ab6b48c0b55b908b1e5a41c9594"
 }
