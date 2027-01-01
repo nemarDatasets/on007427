@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Comprehensive methodology for sample enrichment in EEG biomarker studies for Alzheimer’s risk classification",
-  "description": "This EEG dataset supports a methodology for sample enrichment in EEG biomarker studies aimed at classifying Alzheimer's risk. It includes recordings from asymptomatic carriers of the PSEN1-E280A variant (G1) and matched healthy non-carrier controls (G2). The data are intended for developing and validating EEG-based biomarkers of familial Alzheimer's disease risk.",
+  "description": "This dataset contains EEG recordings from asymptomatic carriers of the PSEN1-E280A variant, which is associated with familial Alzheimer's disease, and from matched non-carrier controls. It supports a methodology for sample enrichment in EEG biomarker studies aimed at classifying Alzheimer's risk.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -15,11 +15,6 @@
   "keywords": [
     {
       "term": "EEG"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "Alzheimer Disease",
@@ -36,15 +31,7 @@
       "term": "risk classification"
     },
     {
-      "term": "asymptomatic carriers"
-    },
-    {
-      "term": "Presenilin-1",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D051136"
-    },
-    {
-      "term": "Familial Alzheimer's disease"
+      "term": "familial Alzheimer's disease"
     }
   ],
   "related_identifiers": [
